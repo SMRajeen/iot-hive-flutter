@@ -1,17 +1,22 @@
-# iot_hive
+# IoT Hive Flutter
 
-A new Flutter project.
+A Flutter application developed as part of my Full-Stack Developer learning journey.
 
-## Getting Started
+## About
 
-This project is a starting point for a Flutter application.
+IoT Hive is a marketplace platform concept for IoT projects where users can explore, share, and discover IoT solutions.
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Firebase (Future)
+- Django REST API (Future)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Development Progress
+
+### Day 1
+✅ Flutter environment setup  
+✅ First Flutter application created  
+✅ Learned Flutter widget structure  
+✅ Uploaded project to GitHub
