@@ -1,67 +1,128 @@
+
+
 import 'package:flutter/material.dart';
 
-void main() {
+void main(){
   runApp(const MyApp());
 }
 
-class MyApp extends StatelessWidget {
+class MyApp extends StatelessWidget{
+
   const MyApp({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context){
     return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: const MyHomePage(title: 'IOT Hive'),
+      debugShowCheckedModeBanner: false,
+      home: HomePage(),
     );
   }
 }
 
-class MyHomePage extends StatefulWidget {
-  const MyHomePage({super.key, required this.title});
+class HomePage extends StatelessWidget {
 
-  final String title;
-
-  @override
-  State<MyHomePage> createState() => _MyHomePageState();
-}
-
-class _MyHomePageState extends State<MyHomePage> {
-  int _counter = 0;
-
-  void _incrementCounter() {
-    setState(() {
-      _counter++;
-    });
-  }
+  const HomePage({super.key});
 
   @override
-  Widget build(BuildContext context) {
- 
+  Widget build(BuildContext context){
     return Scaffold(
-      appBar: AppBar(
-        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        title: Text(widget.title),
-      ),
-      body: Center(
+      body : Center(
         child: Column(
-          mainAxisAlignment: .center,
+          mainAxisAlignment: MainAxisAlignment.center,
+
+
           children: [
-            const Text('Welcome to IoT Hive'),
-            Text(
-              '$_counter',
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
-          ],
+
+
+          Image.asset(
+            "assets/images/logo.jpg",
+            width: 150,
+          ),
+
+          SizedBox(height: 20),
+
+          Text(
+          "IoT Hive",
+          style: TextStyle(
+            fontSize: 40,
+            fontWeight: FontWeight.bold,
+          ),
         ),
+
+        SizedBox(height: 10),
+
+        Text(
+          "Explore Amazing IoT Projects",
+          style: TextStyle(
+            fontSize: 18,
+          ),
+          textAlign: TextAlign.center,
+        ),
+
+        SizedBox(height: 30),
+        SizedBox(
+          width: 250,
+          height: 50,
+
+          child:ElevatedButton(
+            onPressed: (){}, 
+
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Colors.blue,
+              foregroundColor: Colors.white,
+
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(15),
+              )
+            ),
+
+
+            child: Text(
+              "Login", 
+              style: TextStyle(
+                fontSize: 18,
+                fontWeight: FontWeight.bold,
+                ),
+              ),
+            ),
+        ),
+        SizedBox(height: 20),
+        SizedBox(
+             width: 250,
+          height: 50,
+
+          child:ElevatedButton(
+            onPressed: (){}, 
+
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Colors.blue,
+              foregroundColor: Colors.white,
+
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(15),
+              )
+            ),
+
+
+            child: Text(
+              "Register", 
+              style: TextStyle(
+                fontSize: 18,
+                fontWeight: FontWeight.bold,
+                ),
+              ),
+            ),
+            ),
+            SizedBox(height: 30),
+            SizedBox(
+              child: Text("Continue as Guest"),
+            )
+
+
+        
+        ],
       ),
-      floatingActionButton: FloatingActionButton(
-        onPressed: _incrementCounter,
-        tooltip: 'Increment',
-        child: const Icon(Icons.add),
-      ),
+      )
     );
   }
 }
